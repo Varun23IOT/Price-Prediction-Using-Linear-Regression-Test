@@ -24,12 +24,20 @@ Kaggle: https://www.kaggle.com/datasets/erolmasimov/price-prediction-multiple-li
 ```bash
 pip install pandas numpy scikit-learn matplotlib kagglehub
 ```
+## 📊 Machine Learning Workflow
 
-## ▶️ Run
+1. Download Dataset
+2. Load Dataset
+3. Explore Data
+4. Clean Missing Values
+5. Feature Selection
+6. Train-Test Split
+7. Train Multiple Linear Regression Model
+8. Predict Prices
+9. Evaluate Model
+10. Visualize Results
 
-```bash
-python model.py
-```
+---
 
 ## 📊 Model Evaluation
 - R² Score
